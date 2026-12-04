@@ -1,4 +1,4 @@
-# Eating Patterns and Mental Well-Being: A Literature Review
+# Eating Patterns & Mental Well Being Analysis
 
 This academic literature review explores how meal timing, meal consistency, and diet quality relate to reported mood, energy, and daily functioning. It also considers how digital self-tracking tools can record eating routines and self-reported experiences.
 
